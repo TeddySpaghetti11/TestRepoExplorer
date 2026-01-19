@@ -1,0 +1,17 @@
+if SHIELD_EXPLORERBLANK_LEFT
+
+# Name must be less than 16 characters long!
+config ZMK_KEYBOARD_NAME
+    default "EXPLORERBLANK"
+
+config ZMK_SPLIT_ROLE_CENTRAL
+    default y
+
+endif
+
+if SHIELD_EXPLORERBLANK_LEFT || SHIELD_EXPLORERBLANK_RIGHT
+
+config ZMK_SPLIT
+    default y
+
+endif
